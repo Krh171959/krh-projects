@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+ <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+    }
+  </style>
+
+
+
+
+
+</head>
+
+  <body class="bg-gray-100 text-gray-800 min-h-screen flex flex-col items-center p-4">
+
+  <!-- Header -->
+  <header class="text-center my-6">
+    <h1 class="text-5xl font-bold text-blue-700">GOODNEWS</h1>
+    <p class="text-lg text-gray-600 mt-2">khfor/jesuschrist</p>
+  </header>
+
+  <!-- Date and Clock -->
+  <div class="mb-6 text-center">
+    <p id="date" class="text-xl font-semibold text-gray-700"></p>
+    <p id="clock" class="text-2xl font-bold text-blue-600"></p>
+  </div>
+
+  <!-- Bible Verse Card -->
+  <div class="w-full max-w-xl bg-gradient-to-r from-blue-200 via-purple-200 to-pink-200 rounded-xl shadow-lg p-6 mb-6">
+    <h2 class="text-2xl font-semibold mb-2 text-gray-800">Verse of the Day</h2>
+    <p class="text-lg italic text-gray-700">
+      “For I know the plans I have for you,” declares the Lord, “plans to prosper you and not to harm you, plans to give you hope and a future.”
+    </p>
+    <p class="text-right mt-4 font-semibold text-gray-800">— Jeremiah 29:11</p>
+  </div>
+
+  <!-- Explanation Card -->
+  <div class="w-full max-w-xl bg-gradient-to-r from-yellow-100 via-pink-100 to-red-100 rounded-xl shadow-md p-6">
+    <h3 class="text-xl font-semibold mb-2 text-gray-800">Reflection</h3>
+    <p class="text-gray-700 leading-relaxed">
+      This verse reminds us that God’s intentions for us are rooted in love and purpose. Even when life feels uncertain, we can trust that He is guiding us toward a hopeful future. Let this promise be your anchor today.
+    </p>
+  </div>
+
+  <!-- JavaScript for Date and Clock -->
+  <script>
+    function updateDateTime() {
+      const now = new Date();
+      const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+      document.getElementById('date').textContent = now.toLocaleDateString('en-US', options);
+      document.getElementById('clock').textContent = now.toLocaleTimeString('en-US');
+    }
+    setInterval(updateDateTime, 1000);
+    updateDateTime();
+  </script>
+
+
+
+</body>
+</html>
